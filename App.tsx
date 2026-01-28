@@ -1,12 +1,11 @@
-
 import React, { useState, useEffect } from 'react';
-import { Sidebar } from './components/Sidebar';
-import { Dashboard } from './components/Dashboard';
-import { BehavioralLog } from './components/BehavioralLog';
-import { ClinicalNotes } from './components/ClinicalNotes';
-import { PECSBoard } from './components/PECSBoard';
-import { AIAssistant } from './components/AIAssistant';
-import { VoiceConsultation } from './components/VoiceConsultation';
+import { Sidebar } from './components/Sidebar.tsx';
+import { Dashboard } from './components/Dashboard.tsx';
+import { BehavioralLog } from './components/BehavioralLog.tsx';
+import { ClinicalNotes } from './components/ClinicalNotes.tsx';
+import { PECSBoard } from './components/PECSBoard.tsx';
+import { AIAssistant } from './components/AIAssistant.tsx';
+import { VoiceConsultation } from './components/VoiceConsultation.tsx';
 
 enum View {
   Dashboard = 'dashboard',
