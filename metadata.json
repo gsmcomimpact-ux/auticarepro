@@ -1,0 +1,8 @@
+{
+  "name": "AutiCare Pro",
+  "description": "Une plateforme professionnelle complète pour le suivi thérapeutique, comportemental et éducatif des enfants autistes, facilitant la collaboration entre parents et praticiens.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
